@@ -1,0 +1,3 @@
+Hello, world! This is a test checking for comma-dash.
+Another line,- with more symbols,- and text.
+Just a comma, and a dash - separated.
